@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Геолокация и Хранилища</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Геолокация и Хранилища</h1>
+
+        <!-- Раздел 1: Получение местоположения -->
+        <section>
+            <h2>1. Определение местоположения</h2>
+            <button id="getLocation">Определить местоположение</button>
+            <p id="coordinates"></p>
+        </section>
+
+        <!-- Раздел 2: Работа с LocalStorage -->
+        <section>
+            <h2>2. Работа с LocalStorage</h2>
+            <form id="localStorageForm">
+                <label for="comment">Комментарий:</label>
+                <input type="text" id="comment" required>
+                <button type="submit">Сохранить в LocalStorage</button>
+            </form>
+            <div id="localStorageData"></div>
+        </section>
+
+        <!-- Раздел 3: Работа с IndexedDB -->
+        <section>
+            <h2>3. Работа с IndexedDB</h2>
+            <form id="indexedDBForm">
+                <label for="indexedDBComment">Комментарий:</label>
+                <input type="text" id="indexedDBComment" required>
+                <button type="submit">Сохранить в IndexedDB</button>
+            </form>
+            <button id="showIndexedDBData">Показать данные из IndexedDB</button>
+            <div id="indexedDBData"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
